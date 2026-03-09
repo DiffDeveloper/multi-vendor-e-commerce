@@ -1,0 +1,21 @@
+{
+  "name": "multi-vendor-commerce",
+  "private": true,
+  "packageManager": "pnpm@10.30.3",
+  "scripts": {
+    "dev": "corepack pnpm --filter @apps/web --filter @apps/api --parallel run dev",
+    "build": "corepack pnpm -r --filter ./apps/* run build",
+    "lint": "corepack pnpm -r --filter ./apps/* run lint",
+    "typecheck": "corepack pnpm -r --filter ./apps/* run typecheck",
+    "test": "corepack pnpm -r --filter ./apps/* run test",
+    "format": "corepack pnpm -r run format",
+    "dev:turbo": "turbo run dev --parallel",
+    "build:turbo": "turbo run build",
+    "typecheck:turbo": "turbo run typecheck"
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2",
+    "turbo": "^2.5.8",
+    "typescript": "^5.9.3"
+  }
+}

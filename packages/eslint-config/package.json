@@ -1,0 +1,6 @@
+{
+  "name": "@packages/eslint-config",
+  "private": true,
+  "version": "0.0.1",
+  "main": "base.js"
+}
